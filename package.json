@@ -1,0 +1,11 @@
+{
+  "name": "flowbreak",
+  "version": "1.0.0",
+  "description": "Premium interval tracker with modular architecture.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
